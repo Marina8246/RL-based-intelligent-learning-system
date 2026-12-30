@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.1.0",
+  "files": [
+    {
+      "file": "sample_beginner_heuristic_seed0.json",
+      "profile": "beginner",
+      "demo_policy": "heuristic",
+      "seed": 0,
+      "num_steps": 38,
+      "attempts_used": 60,
+      "termination_reason": "exit_evaluation_completed",
+      "course_completed": false
+    },
+    {
+      "file": "sample_beginner_heuristic_seed1.json",
+      "profile": "beginner",
+      "demo_policy": "heuristic",
+      "seed": 1,
+      "num_steps": 38,
+      "attempts_used": 60,
+      "termination_reason": "exit_evaluation_completed",
+      "course_completed": false
+    },
+    {
+      "file": "sample_beginner_random_seed0.json",
+      "profile": "beginner",
+      "demo_policy": "random",
+      "seed": 0,
+      "num_steps": 44,
+      "attempts_used": 60,
+      "termination_reason": "exit_evaluation_completed",
+      "course_completed": false
+    },
+    {
+      "file": "sample_intermediate_heuristic_seed0.json",
+      "profile": "intermediate",
+      "demo_policy": "heuristic",
+      "seed": 0,
+      "num_steps": 40,
+      "attempts_used": 60,
+      "termination_reason": "exit_evaluation_completed",
+      "course_completed": false
+    },
+    {
+      "file": "sample_intermediate_heuristic_seed1.json",
+      "profile": "intermediate",
+      "demo_policy": "heuristic",
+      "seed": 1,
+      "num_steps": 39,
+      "attempts_used": 60,
+      "termination_reason": "exit_evaluation_completed",
+      "course_completed": false
+    },
+    {
+      "file": "sample_intermediate_random_seed0.json",
+      "profile": "intermediate",
+      "demo_policy": "random",
+      "seed": 0,
+      "num_steps": 44,
+      "attempts_used": 60,
+      "termination_reason": "exit_evaluation_completed",
+      "course_completed": false
+    },
+    {
+      "file": "sample_advanced_heuristic_seed0.json",
+      "profile": "advanced",
+      "demo_policy": "heuristic",
+      "seed": 0,
+      "num_steps": 24,
+      "attempts_used": 33,
+      "termination_reason": "course_completed",
+      "course_completed": true
+    },
+    {
+      "file": "sample_advanced_heuristic_seed1.json",
+      "profile": "advanced",
+      "demo_policy": "heuristic",
+      "seed": 1,
+      "num_steps": 37,
+      "attempts_used": 60,
+      "termination_reason": "exit_evaluation_completed",
+      "course_completed": false
+    },
+    {
+      "file": "sample_advanced_random_seed0.json",
+      "profile": "advanced",
+      "demo_policy": "random",
+      "seed": 0,
+      "num_steps": 42,
+      "attempts_used": 60,
+      "termination_reason": "exit_evaluation_completed",
+      "course_completed": false
+    }
+  ]
+}
